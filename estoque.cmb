@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<!DOCTYPE cambalache-project SYSTEM "cambalache-project.dtd">
+<!-- Created with Cambalache 0.96.3 -->
+<cambalache-project version="0.96.0" target_tk="gtk-4.0">
+  <ui filename="itens.ui" sha256="7b9a3976a2c1de67acb0e9edc50fffa00f865572f20afd1ff9c3f02598154a21"/>
+  <ui filename="classes.ui" sha256="a22d4d62f80b19538204503b312b45907cbf4a08e51e9b78a3e9bbe7e109700c"/>
+  <ui filename="nova_classe.ui" sha256="3f30a2c23ac6c1be85e341ef5d3a9789a505dd464f2a2d3ee30793fd88ff93b3"/>
+  <ui filename="novo_item.ui" sha256="4d0207a3dde7e0e3200ca2d475b2eb61f358be573af8526703668e85de3321d1"/>
+  <ui filename="edit_item.ui" sha256="fe570a692d768845d5eb2c8eaa7b253c98dcd03d930388f15f6f01813576655e"/>
+  <ui filename="movimento.ui" sha256="13158ea426fb1e9b56b5b6f0d18b6858715db1922157ab1f3770993625b2046f"/>
+  <ui filename="print_movimento.ui" sha256="130671f28ebdf12fdfb2770a8f02dd324db83a8e0d485d66fe11834fa6d95783"/>
+  <ui filename="estoque.ui" sha256="80dcc3b767a01a9fe88c3c39d34b46a5119f13cb59716072c5c6ab1d240d14df"/>
+</cambalache-project>

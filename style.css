@@ -1,0 +1,45 @@
+
+.danger{
+	background-image: none;
+	background-color:#FF0000; 
+	color: #FFFFFF;
+	border-radius:5px;
+}
+
+.primary{
+	background-image: none;
+	background:#0077b6;
+	color: #FFFFFF;
+	border-radius:5px;
+}
+
+.secondary{
+	background-image: none;
+	background-color:#BFBFBF;
+	color: #000000;
+	border-radius:5px;
+	
+}
+
+.info{
+	background-image: none;
+	background-color: #0dcaf0;
+	color: #000000;
+	border-radius:5px;
+}
+
+entry, dropdown, textview{
+	outline: none;
+	border: 1px solid #ced4da;
+	border-radius: 0.25rem;
+	background: #FFFFFF;
+}
+
+label, entry, dropdown {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12pt;
+}
+
+.uppercase-text {
+  text-transform: uppercase;
+}
